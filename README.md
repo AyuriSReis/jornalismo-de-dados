@@ -1,10 +1,12 @@
-# 📊 Ciência de Dados & Jornalismo Investigativo — Portfólio Técnico
-
-[![Autor](https://img.shields.io/badge/Autor-Ayuri%20Reis-111111?style=for-the-badge&logo=github)](https://github.com/AyuriSReis)
-[![Portfólio Web](https://img.shields.io/badge/Portf%C3%B3lio-ayurisreis.github.io-B91C1C?style=for-the-badge&logo=google-chrome&logoColor=white)](https://github.com/AyuriSReis/portfolio)
-[![Prêmio Cláudio Weber Abramo 2025](https://img.shields.io/badge/%F0%9F%8F%86%20Vencedor%202025-Pr%C3%AAmio%20Cl%C3%A1udio%20Weber%20Abramo%20(Dados%20Abertos)-D97706?style=for-the-badge)](https://mais.opovo.com.br/reportagens-especiais/policiais-seguranca-publica/2025/06/09/letais-violentos-e-intencionais-os-crimes-contra-policiais-no-ceara.html)
-[![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](./notebooks)
-[![Licença CC BY 4.0](https://img.shields.io/badge/Licen%C3%A7a-CC%20BY%204.0-2563EB?style=for-the-badge)](https://creativecommons.org/licenses/by/4.0/)
+<div align="center">
+  <img src="./assets/repo-banner.svg" width="100%" alt="Jornalismo de Dados & Ciência Aplicada" />
+  <br/><br/>
+  <a href="https://github.com/AyuriSReis"><img src="https://img.shields.io/badge/PERFIL-AYURI%20REIS-10141B?style=for-the-badge&labelColor=DC2626" alt="Autor" /></a>&nbsp;
+  <a href="https://ayurisreis.github.io/portfolio/"><img src="https://img.shields.io/badge/WEB-PORTF%C3%93LIO%20INTERATIVO-10141B?style=for-the-badge&labelColor=171C26" alt="Portfólio" /></a>&nbsp;
+  <a href="https://mais.opovo.com.br/reportagens-especiais/policiais-seguranca-publica/2025/06/09/letais-violentos-e-intencionais-os-crimes-contra-policiais-no-ceara.html"><img src="https://img.shields.io/badge/%E2%98%85%20PR%C3%8AMIO%20ABRAMO%202025-VENCEDOR%20DADOS%20ABERTOS-10141B?style=for-the-badge&labelColor=D97706" alt="Prêmio Abramo 2025" /></a>&nbsp;
+  <a href="./notebooks"><img src="https://img.shields.io/badge/NOTEBOOKS-17%20ARQUIVOS%20.IPYNB-10141B?style=for-the-badge&labelColor=171C26" alt="Notebooks" /></a>
+</div>
+<br/>
 
 Repositório central de **Ciência de Dados, Engenharia de Dados (ETL), Visão Computacional, Geoprocessamento e Análise Estatística** aplicadas a investigações jornalísticas de interesse público desenvolvidas por **Ayuri Reis** na **Central de Dados O POVO+**.
 
